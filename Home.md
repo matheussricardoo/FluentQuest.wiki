@@ -1,65 +1,65 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4682B4&height=200&section=header&text=FluentQuest&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Aprendizado%20de%20idiomas%20de%20forma%20interativa&descAlignY=60&descSize=18"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4682B4&height=200&section=header&text=FluentQuest&fontSize=45&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Interactive%20language%20learning&descAlignY=60&descSize=18"/>
 </p>
 
-**FluentQuest** é um jogo de terminal interativo que transforma o aprendizado de idiomas em uma experiência dinâmica e envolvente.  
-Com minigames desafiadores e um sistema de recompensas, o jogo incentiva a prática contínua de vocabulário e compreensão de forma intuitiva e motivadora.
+**FluentQuest** is an interactive terminal-based game that transforms language learning into a dynamic and engaging experience.  
+With challenging mini-games and a reward system, it encourages continuous vocabulary and comprehension practice in an intuitive and motivating way.
 
 ---
 
-## 📑 Índice
+## 📑 Table of Contents
 
-- [🗂️ Estrutura do Projeto](#️-estrutura-do-projeto)
+- [🗂️ Project Structure](#️-project-structure)
   - [🎨 Design](#-design)
   - [🎮 FluentQuest](#-fluentquest)
-    - [📁 Subpastas internas](#-subpastas-internas)
+    - [📁 Internal Subfolders](#-internal-subfolders)
   - [🧭 User Flow](#-user-flow)
-- [🚀 Pronto para jogar?](#-pronto-para-jogar)
+- [🚀 Ready to play?](#-ready-to-play)
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## 🗂️ Project Structure
 
-Explore os principais diretórios do projeto para entender sua organização:
+Explore the main directories of the project to understand its organization:
 
 ### 🎨 [`Design`](https://github.com/matheussricardoo/FluentQuest/tree/main/Design)  
-> Documentação visual e conceitual do jogo.
+> Visual and conceptual documentation of the game.
 
 ---
 
 ### 🎮 [`FluentQuest`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest)  
-> Diretório principal com o código do jogo.
+> Main directory containing the game code.
 
-#### 📁 Subpastas internas:
+#### 📁 Internal Subfolders:
 
 - **📘 [`Exercícios`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest/FluentQuest/Exerc%C3%ADcios)**  
-  🔹 Códigos de cada minigame e desafio de vocabulário.
+  🔹 Code for each mini-game and vocabulary challenge.
 
 - **📖 [`História`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest/FluentQuest/Historia)**  
-  🔹 Exercícios narrativos interativos com 3 histórias diferentes.
+  🔹 Interactive narrative exercises with 3 different stories.
 
 - **📋 [`Menu`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest/FluentQuest/Menu)**  
-  🔹 Sistema de menus para navegação entre modos e funcionalidades.
+  🔹 Menu system for navigating between game modes and features.
 
 - **🖼️ [`PrintDosExs`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest/FluentQuest/PrintDosExs)**  
-  🔹 Ilustrações com arte em ASCII para enriquecer a experiência.
+  🔹 ASCII-style art illustrations to enrich the experience.
 
 - **🛠️ [`Utils`](https://github.com/matheussricardoo/FluentQuest/tree/main/FluentQuest/FluentQuest/Utils)**  
-  🔹 Funções auxiliares reutilizadas em várias partes do código.
+  🔹 Utility functions reused across the codebase.
 
 - **🚀 [`main.swift`](https://github.com/matheussricardoo/FluentQuest/blob/main/FluentQuest/FluentQuest/main.swift)**  
-  🔹 Arquivo principal que inicializa e executa o jogo no terminal.
+  🔹 Main file that initializes and runs the game in the terminal.
 
 ---
 
 ### 🧭 [`User Flow`](https://github.com/matheussricardoo/FluentQuest/tree/main/User%20flow)  
-> Fluxo de navegação e interações do usuário com o jogo.
+> Navigation and interaction flow between the user and the game.
 
 ---
 
-## 🚀 Pronto para jogar?
+## 🚀 Ready to play?
 
-Siga para o guia de [📥 Instalação](#) ou veja como [🕹️ Jogar FluentQuest](#) e comece sua jornada no aprendizado gamificado! 🌍✨
+Head over to the [📥 Installation Guide](#) or check [🕹️ How to Play FluentQuest](#) and start your gamified language journey! 🌍✨
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4682B4&height=120&section=footer"/>
